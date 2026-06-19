@@ -1,0 +1,8 @@
+
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PageController;
+
+Route::get('/', [PageController::class, 'index'])->name('home');
+Route::resource('todos', PageController::class);
